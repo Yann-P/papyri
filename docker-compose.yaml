@@ -3,8 +3,6 @@ services:
     build:
       context: .
       dockerfile: viewer/Dockerfile
-    ports:
-      - "4321:4321"
     environment:
       - PAPYRI_UPLOAD_TOKEN=${PAPYRI_UPLOAD_TOKEN:-dev}
     volumes:
